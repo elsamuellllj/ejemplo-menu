@@ -1,189 +1,37 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carta Plaza</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+<nav class="navbar">
 
-    <!-- =============================== -->
-    <!--        MENÚ DE NAVEGACIÓN       -->
-    <!-- =============================== -->
+    <div class="logo">CARTA PLAZA</div>
 
-    <nav class="navbar">
-        <ul>
+    <!-- Botón hamburguesa solo para móvil -->
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
 
-            <!-- Ejemplo de categoría con submenú -->
-            <li class="dropdown">
-                <a href="#">Desayunos</a>
-                <ul class="submenu">
-                    <li><a href="#desayunos">Ver todo</a></li>
-                </ul>
-            </li>
+    <!-- CONTENEDOR DEL MENÚ ORIGINAL -->
+    <ul id="nav-links">
 
-            <li class="dropdown">
-                <a href="#">Comida Rápida</a>
-                <ul class="submenu">
-                    <li><a href="#comidarapida">Ver todo</a></li>
-                </ul>
-            </li>
+        <li class="dropdown">
+            <a href="#">Desayunos</a>
+            <ul class="submenu">
+                <li><a href="#desayunos">Ver todo</a></li>
+            </ul>
+        </li>
 
-            <li class="dropdown">
-                <a href="#">Pastas</a>
-                <ul class="submenu">
-                    <li><a href="#pastas">Ver todo</a></li>
-                </ul>
-            </li>
+        <li class="dropdown">
+            <a href="#">Comida Rápida</a>
+            <ul class="submenu">
+                <li><a href="#comidarapida">Ver todo</a></li>
+            </ul>
+        </li>
 
-            <li class="dropdown">
-                <a href="#">Pizzas</a>
-                <ul class="submenu">
-                    <li><a href="#pizzas">Ver todo</a></li>
-                </ul>
-            </li>
+        <li class="dropdown">
+            <a href="#">Pastas</a>
+            <ul class="submenu">
+                <li><a href="#pastas">Ver todo</a></li>
+            </ul>
+        </li>
 
-            <li class="dropdown">
-                <a href="#">Sandwich</a>
-                <ul class="submenu">
-                    <li><a href="#sandwich">Ver todo</a></li>
-                </ul>
-            </li>
-
-            <li class="dropdown">
-                <a href="#">Bebidas----------------</a>
-                <ul class="submenu">
-                    <li><a href="#bebidasfrias">Bebidas frías</a></li>
-                    <li><a href="#bebidascalientes">Bebidas calientes</a></li>
-                </ul>
-            </li>
-
-            <li class="dropdown">
-                <a href="#">Panadería</a>
-                <ul class="submenu">
-                    <li><a href="#panaderia">Ver todo</a></li>
-                </ul>
-            </li>
-        </ul>
-    </nav>
-
-    <!-- =============================== -->
-    <!--      SECCIONES DEL MENÚ         -->
-    <!-- =============================== -->
-
-    <!-- EJEMPLO COMPLETO DE UNA SECCIÓN -->
-    <section id="desayunos" class="categoria">
-        <h2>DESAYUNOS</h2>
-
-        <!-- Cada plato es una tarjeta -->
-        <div class="item">
-            <h3>0100 Porción de fruta <span>$10.000</span></h3>
-            <p>Deliciosos cortes frescos de fruta.</p>
-        </div>
-
-        <div class="item">
-            <h3>0101 Parfait de frutas <span>$9.000</span></h3>
-            <p>Cortes frescos de fruta, yogurt y cereal.</p>
-        </div>
-
-        <!-- Puedes seguir copiando este bloque para más platos -->
-    </section>
-
-
-    <!-- SECCIÓN VACÍA PARA QUE PEGUES TUS DATOS -->
-    <section id="comidarapida" class="categoria">
-        <h2>COMIDA RÁPIDA</h2>
-
-        <!-- EJEMPLO: -->
-        <div class="item">
-            <h3>0100 Porción de fruta <span>$10.000</span></h3>
-            <p>Deliciosos cortes frescos de fruta.</p>
-        </div>
-
-        <div class="item">
-            <h3>0101 Parfait de frutas <span>$9.000</span></h3>
-            <p>Cortes frescos de fruta, yogurt y cereal.</p>
-        </div>
-    </section>
-
-    <section id="pastas" class="categoria">
-        <h2>PASTAS</h2>
-         <div class="item">
-            <h3>0100 Porción de fruta <span>$10.000</span></h3>
-            <p>Deliciosos cortes frescos de fruta.</p>
-        </div>
-
-        <div class="item">
-            <h3>0101 Parfait de frutas <span>$9.000</span></h3>
-            <p>Cortes frescos de fruta, yogurt y cereal.</p>
-        </div>
-    </section>
-
-    <section id="pizzas" class="categoria">
-        <h2>PIZZAS</h2>
-         <div class="item">
-            <h3>0100 Porción de fruta <span>$10.000</span></h3>
-            <p>Deliciosos cortes frescos de fruta.</p>
-        </div>
-
-        <div class="item">
-            <h3>0101 Parfait de frutas <span>$9.000</span></h3>
-            <p>Cortes frescos de fruta, yogurt y cereal.</p>
-        </div>
-    </section>
-
-    <section id="sandwich" class="categoria">
-        <h2>SANDWICH</h2>
-        <div class="item">
-            <h3>0100 Porción de fruta <span>$10.000</span></h3>
-            <p>Deliciosos cortes frescos de fruta.</p>
-        </div>
-
-        <div class="item">
-            <h3>0101 Parfait de frutas <span>$9.000</span></h3>
-            <p>Cortes frescos de fruta, yogurt y cereal.</p>
-        </div>
-    </section>
-
-    <section id="bebidasfrias" class="categoria">
-        <h2>BEBIDAS FRÍAS</h2>
-         <div class="item">
-            <h3>0100 Porción de fruta <span>$10.000</span></h3>
-            <p>Deliciosos cortes frescos de fruta.</p>
-        </div>
-
-        <div class="item">
-            <h3>0101 Parfait de frutas <span>$9.000</span></h3>
-            <p>Cortes frescos de fruta, yogurt y cereal.</p>
-        </div>
-    </section>
-
-    <section id="bebidascalientes" class="categoria">
-        <h2>BEBIDAS CALIENTES</h2>
-         <div class="item">
-            <h3>0100 Porción de fruta <span>$10.000</span></h3>
-            <p>Deliciosos cortes frescos de fruta.</p>
-        </div>
-
-        <div class="item">
-            <h3>0101 Parfait de frutas <span>$9.000</span></h3>
-            <p>Cortes frescos de fruta, yogurt y cereal.</p>
-        </div>
-    </section>
-
-    <section id="panaderia" class="categoria">
-        <h2>PANADERÍA</h2>
-         <div class="item">
-            <h3>0100 Porción de fruta <span>$10.000</span></h3>
-            <p>Deliciosos cortes frescos de fruta.</p>
-        </div>
-
-        <div class="item">
-            <h3>0101 Parfait de frutas <span>$9.000</span></h3>
-            <p>Cortes frescos de fruta, yogurt y cereal.</p>
-        </div>
-    </section>
-
-</body>
-</html>
+        <li class="dropdown">
+            <a href="#">Pizzas</a>
+            <ul class="submenu">
+                <li><a href="#pizzas">Ver todo</a></li>
+            </ul>
+        <
