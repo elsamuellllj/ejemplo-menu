@@ -11,6 +11,18 @@ body {
 .navbar {
     background: #cc0e0e;
     padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
 }
 
 .navbar ul {
@@ -31,15 +43,11 @@ body {
     display: block;
 }
 
-/* Hover: cambia color */
 .navbar a:hover {
     background: #030303;
 }
 
-/* =============================== */
-/*        SUBMENÚ DESPLEGABLE     */
-/* =============================== */
-
+/* Submenú */
 .submenu {
     display: none;
     position: absolute;
@@ -78,7 +86,6 @@ body {
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
 
-/* Nombre del plato + precio */
 .item h3 {
     display: flex;
     justify-content: space-between;
@@ -89,4 +96,72 @@ body {
 .item p {
     color: #e4dada;
     margin-top: 5px;
+}
+
+/* =============================== */
+/*      BOTÓN HAMBURGUESA         */
+/* =============================== */
+
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Empaquetamos UL del menú */
+#nav-links {
+    display: flex;
+}
+
+/* =============================== */
+/*          MODO CELULAR          */
+/* =============================== */
+
+@media (max-width: 768px) {
+
+    /* Mostrar botón hamburguesa */
+    .hamburger {
+        display: block;
+    }
+
+    /* Ocultar menú por defecto */
+    #nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #cc0e0e;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        padding: 10px 0;
+    }
+
+    /* Mostrar menú al abrir */
+    #nav-links.open {
+        display: flex;
+    }
+
+    /* Estilo de los botones en móvil */
+    #nav-links li a {
+        padding: 14px 20px;
+        border-bottom: 1px solid #8b0707;
+    }
+
+    /* Arreglo para que los submenús funcionen con toque */
+    .submenu {
+        position: static;
+        background: #9e0a0a;
+        padding-left: 20px;
+    }
+
+    .dropdown:hover .submenu {
+        display: none; /* desactivar hover */
+    }
+
+    .dropdown:active .submenu {
+        display: block; /* activar al tocar */
+    }
 }
